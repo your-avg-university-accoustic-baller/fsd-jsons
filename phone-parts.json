@@ -1,0 +1,103 @@
+{
+  "cpu": [
+    {
+      "id": "cpu1",
+      "name": "Snapdragon 8 Gen 3",
+      "description": "High performance processor",
+      "price": 150
+    },
+    {
+      "id": "cpu2",
+      "name": "MediaTek Dimensity 9300",
+      "description": "Balanced performance and efficiency",
+      "price": 120
+    },
+    {
+      "id": "cpu3",
+      "name": "Apple A17 Pro",
+      "description": "Premium flagship processor",
+      "price": 200
+    },
+    {
+      "id": "cpu4",
+      "name": "Snapdragon 7 Gen 2",
+      "description": "Mid-range efficient processor",
+      "price": 80
+    },
+    {
+      "id": "cpu5",
+      "name": "Exynos 2400",
+      "description": "Samsung flagship chip",
+      "price": 140
+    }
+  ],
+  "os": [
+    {
+      "id": "os1",
+      "name": "Android 14",
+      "description": "Latest Android version",
+      "price": 0
+    },
+    {
+      "id": "os2",
+      "name": "iOS 17",
+      "description": "Apple mobile operating system",
+      "price": 0
+    },
+    {
+      "id": "os3",
+      "name": "ColorOS 14",
+      "description": "Custom Android skin by Oppo",
+      "price": 0
+    },
+    {
+      "id": "os4",
+      "name": "OneUI 6",
+      "description": "Samsung Android interface",
+      "price": 0
+    },
+    {
+      "id": "os5",
+      "name": "OxygenOS 14",
+      "description": "OnePlus custom Android",
+      "price": 0
+    }
+  ],
+  "color": [
+    {
+      "id": "color1",
+      "name": "Midnight Black",
+      "description": "Classic black finish",
+      "price": 0,
+      "hex": "#1a1a1a"
+    },
+    {
+      "id": "color2",
+      "name": "Silver White",
+      "description": "Elegant white color",
+      "price": 0,
+      "hex": "#f0f0f0"
+    },
+    {
+      "id": "color3",
+      "name": "Ocean Blue",
+      "description": "Deep blue gradient",
+      "price": 20,
+      "hex": "#1e40af"
+    },
+    {
+      "id": "color4",
+      "name": "Sunset Orange",
+      "description": "Vibrant orange finish",
+      "price": 20,
+      "hex": "#ea580c"
+    },
+    {
+      "id": "color5",
+      "name": "Forest Green",
+      "description": "Nature inspired green",
+      "price": 20,
+      "hex": "#15803d"
+    }
+  ]
+}
